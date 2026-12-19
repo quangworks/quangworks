@@ -12,7 +12,7 @@ Sinh viên năm 3 ngành Mạng máy tính và Truyền thông dữ liệu – �
 | **Cloud & Infra** | AWS (EC2, RDS, ECR, S3, CloudFront, VPC, IAM, SSM, Secrets Manager, EventBridge, CloudWatch), Terraform|
 | **Container & CI/CD** | Docker, Docker Compose, GitHub Actions (OIDC), Caddy, Nginx |
 | **Mạng & OS** | Linux (Ubuntu), TCP/IP, DNS, HTTP/HTTPS, Subnetting, ns-3 |
-| **Ngôn ngữ & DB** | Python, Bash, C++, Java, MySQL, Redis, Git |
+| **Ngôn ngữ & DB** | Python, C++, Java, MySQL, Bash, Git |
 
 ---
 
